@@ -4,26 +4,14 @@
 
 ---
 
-## 📖 Overview
-Matches candidate resumes against job descriptions to help recruiters rank applicants.
+## 📋 Project Specifications
 
----
-
-## 📊 Project Specifications
-
-### 1. Dataset Details
-* **Source**: Synthetic resume and job posting corpus
-* **Size**: 200+ job descriptions and resumes
-
-### 2. Method & Approach
-* **Approach**: Natural Language Processing (NLP) using TF-IDF vectorization and Cosine Similarity scoring
-* **Metric/Result**: Successfully matches candidates with a precision rate of 88% against ground-truth recruiter selections
-
-### 3. Tech Stack & Tools
-* **Technologies**: Python, pandas, scikit-learn (NLTK)
-
-### ✨ Differentiating Features
-- **Performs automatic keyword extraction, highlighting missing skills directly to the applicant**
+* **Overview**: "Matches candidate resumes against job descriptions to help recruiters rank applicants."
+* **Dataset**: "Synthetic resume and job posting corpus, 200+ job descriptions and resumes"
+* **Method**: "Natural Language Processing (NLP) using TF-IDF vectorization and Cosine Similarity scoring"
+* **Results**: "Successfully matches candidates with a precision rate of 88% against ground-truth recruiter selections"
+* **Tech stack**: "Python, pandas, scikit-learn (NLTK)"
+* **Unique feature**: "Performs automatic keyword extraction, highlighting missing skills directly to the applicant"
 
 ---
 
